@@ -195,8 +195,11 @@ export default {
     ],
     'id-denylist': [
       'error',
-      // There are 0 or more rest parameters in the array
-      // string
+
+      /*
+       * There are 0 or more rest parameters in the array
+       * string
+       */
     ],
     'id-length': [
       'error',
@@ -736,8 +739,11 @@ export default {
     ],
     'no-restricted-globals': [
       'error',
-      // There are 0 or more rest parameters in the array
-      // string | { name: string, message: string }
+
+      /*
+       * There are 0 or more rest parameters in the array
+       * string | { name: string, message: string }
+       */
 
       /*
        * NOTE: Commented out because this object form takes the place of the rest parameters,
@@ -757,8 +763,11 @@ export default {
     ],
     'no-restricted-imports': [
       'error',
-      // There are 0 or more rest parameters in the array
-      // string | { name: string, message: string }
+
+      /*
+       * There are 0 or more rest parameters in the array
+       * string | { name: string, message: string }
+       */
 
       /*
        * NOTE: Commented out because there is nothing to restrict by default.
@@ -796,7 +805,10 @@ export default {
     ],
     'no-restricted-properties': [
       'error',
-      // There are 0 or more rest parameters in the array
+
+      /*
+       * There are 0 or more rest parameters in the array
+       */
       // { object?: string, property: string, message?: string }
 
       /*
@@ -827,8 +839,11 @@ export default {
     ],
     'no-restricted-syntax': [
       'error',
-      // There are 0 or more rest parameters in the array
-      // string | { selector: string, message: string }
+
+      /*
+       * There are 0 or more rest parameters in the array
+       * string | { selector: string, message: string }
+       */
     ],
     'no-return-assign': [
       'error',
