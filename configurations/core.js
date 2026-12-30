@@ -137,6 +137,9 @@ export default {
     eqeqeq: [
       'error',
       'always',
+      {
+        null: 'always',
+      },
     ],
     'for-direction': [
       'error',
