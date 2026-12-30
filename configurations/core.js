@@ -221,6 +221,13 @@ export default {
     'init-declarations': [
       'error',
       'always',
+
+      /*
+       * NOTE: Commented out because the schema accepts this object only after 'never'.
+       */
+      // {
+      //   ignoreForLoopInit: false,
+      // },
     ],
     'jsx-quotes': [
       'error',
