@@ -701,6 +701,9 @@ export default {
     ],
     'no-promise-executor-return': [
       'error',
+      {
+        allowVoid: false,
+      },
     ],
     'no-proto': [
       'error',
