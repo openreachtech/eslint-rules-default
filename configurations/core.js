@@ -486,6 +486,9 @@ export default {
     ],
     'no-eval': [
       'error',
+      {
+        allowIndirect: false,
+      },
     ],
     'no-ex-assign': [
       'error',
