@@ -85,6 +85,13 @@ export default {
       'error',
       {
         max: 20,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 20,
+        variant: 'classic',
       },
     ],
     'consistent-return': [
