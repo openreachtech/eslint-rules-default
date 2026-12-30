@@ -936,6 +936,9 @@ export default {
     ],
     'no-unreachable-loop': [
       'error',
+      {
+        ignore: [],
+      },
     ],
     'no-unsafe-finally': [
       'error',
