@@ -50,6 +50,21 @@ export default {
         ignoreInlineComments: false,
         ignoreConsecutiveComments: false,
         ignorePattern: '',
+
+        /*
+         * NOTE: Commented out because these set the options per comment type,
+         * in place of the three above, and the schema rejects a mix of the two forms.
+         */
+        // line: {
+        //   ignoreInlineComments: false,
+        //   ignoreConsecutiveComments: false,
+        //   ignorePattern: '',
+        // },
+        // block: {
+        //   ignoreInlineComments: false,
+        //   ignoreConsecutiveComments: false,
+        //   ignorePattern: '',
+        // },
       },
     ],
     'class-methods-use-this': [
