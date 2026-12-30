@@ -759,6 +759,40 @@ export default {
       'error',
       // There are 0 or more rest parameters in the array
       // string | { name: string, message: string }
+
+      /*
+       * NOTE: Commented out because there is nothing to restrict by default.
+       * An object in the rest parameters takes the keys of an element of `paths` below.
+       * The object form takes the place of the rest parameters.
+       * In an element of `paths`, give either `importNames` or `allowImportNames`, never both.
+       * An element of `patterns` can also be a string, where every element is one.
+       * In an element of `patterns`, give either `group` or `regex`, never both.
+       * Of the import name keys there, only `importNames` and `importNamePattern` can be given together.
+       */
+      // {
+      //   paths: [
+      //     {
+      //       name: 'module-name',
+      //       message: 'Use another module.',
+      //       importNames: ['alpha'],
+      //       allowImportNames: ['beta'],
+      //       allowTypeImports: false,
+      //     },
+      //   ],
+      //   patterns: [
+      //     {
+      //       group: ['module-name/*'],
+      //       regex: '^module-name/',
+      //       importNames: ['alpha'],
+      //       importNamePattern: '^alpha',
+      //       allowImportNames: ['beta'],
+      //       allowImportNamePattern: '^beta',
+      //       message: 'Use another module.',
+      //       caseSensitive: false,
+      //       allowTypeImports: false,
+      //     },
+      //   ],
+      // },
     ],
     'no-restricted-properties': [
       'error',
