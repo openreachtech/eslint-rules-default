@@ -982,6 +982,9 @@ export default {
         caughtErrorsIgnorePattern: '',
         ignoreRestSiblings: false,
         destructuredArrayIgnorePattern: '',
+        ignoreClassWithStaticInitBlock: false,
+        ignoreUsingDeclarations: false,
+        reportUsedIgnorePattern: false,
       },
     ],
     'no-use-before-define': [
