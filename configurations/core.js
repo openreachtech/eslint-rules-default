@@ -451,6 +451,7 @@ export default {
       'error',
       {
         includeExports: false,
+        allowSeparateTypeImports: false,
       },
     ],
     'no-else-return': [
