@@ -1025,6 +1025,9 @@ export default {
     ],
     'no-useless-escape': [
       'error',
+      {
+        allowRegexCharacters: [],
+      },
     ],
     'no-useless-rename': [
       'error',
