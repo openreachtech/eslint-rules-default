@@ -522,6 +522,7 @@ export default {
       {
         allowEmptyCase: true,
         commentPattern: '',
+        reportUnusedFallthroughComment: false,
       },
     ],
     'no-func-assign': [
