@@ -1052,6 +1052,22 @@ export default {
     'one-var': [
       'error',
       'always',
+
+      /*
+       * NOTE: Commented out because either object form below takes the place of the string above.
+       */
+      // {
+      //   separateRequires: false,
+      //   var: 'always',
+      //   let: 'always',
+      //   const: 'always',
+      //   using: 'always',
+      //   awaitUsing: 'always',
+      // },
+      // {
+      //   initialized: 'always',
+      //   uninitialized: 'always',
+      // },
     ],
     'no-warning-comments': [
       'error',
