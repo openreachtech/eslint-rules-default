@@ -291,7 +291,23 @@ export default {
     ],
     'max-params': [
       'error',
-      3,
+      {
+        max: 3,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 3,
+        countThis: 'except-void',
+
+        /*
+         * NOTE: Commented out because it is the legacy form of `countThis`,
+         * and the schema rejects the two together.
+         * `false` means 'except-void', and `true` means 'always'.
+         */
+        // countVoidThis: false,
+      },
     ],
     'max-statements': [
       'error',
