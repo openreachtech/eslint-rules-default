@@ -865,6 +865,8 @@ export default {
         hoist: 'functions',
         ignoreOnInitialization: false,
         allow: [],
+        ignoreTypeValueShadow: true,
+        ignoreFunctionTypeParameterNameValueShadow: true,
       },
     ],
     'no-shadow-restricted-names': [
