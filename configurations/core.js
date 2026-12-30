@@ -12,6 +12,7 @@ export default {
         setWithoutGet: true,
         getWithoutSet: false,
         enforceForClassMembers: true,
+        enforceForTSTypes: false,
       },
     ],
     'array-callback-return': [
