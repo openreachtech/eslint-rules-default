@@ -1266,6 +1266,10 @@ export default {
     yoda: [
       'error',
       'never',
+      {
+        exceptRange: false,
+        onlyEquality: false,
+      },
     ],
   },
 }
