@@ -798,6 +798,32 @@ export default {
       'error',
       // There are 0 or more rest parameters in the array
       // { object?: string, property: string, message?: string }
+
+      /*
+       * NOTE: Commented out because there is nothing to restrict by default.
+       * Each element needs `object` or `property`.
+       */
+      // {
+      //   object: 'alpha',
+      //   property: 'beta',
+      //   message: 'Use gamma instead.',
+      // },
+
+      /*
+       * NOTE: `allowObjects` goes with `property` alone.
+       */
+      // {
+      //   property: 'beta',
+      //   allowObjects: ['alpha'],
+      // },
+
+      /*
+       * NOTE: `allowProperties` goes with `object` alone.
+       */
+      // {
+      //   object: 'alpha',
+      //   allowProperties: ['beta'],
+      // },
     ],
     'no-restricted-syntax': [
       'error',
