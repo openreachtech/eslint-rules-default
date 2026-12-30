@@ -994,6 +994,9 @@ export default {
         classes: true,
         variables: true,
         allowNamedExports: false,
+        enums: true,
+        typedefs: true,
+        ignoreTypeReferences: true,
       },
     ],
     'no-useless-assignment': [
