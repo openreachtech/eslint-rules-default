@@ -186,6 +186,9 @@ export default {
     'grouped-accessor-pairs': [
       'error',
       'anyOrder',
+      {
+        enforceForTSTypes: false,
+      },
     ],
     'guard-for-in': [
       'error',
