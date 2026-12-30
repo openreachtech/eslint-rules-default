@@ -197,7 +197,7 @@ export default {
       'error',
 
       /*
-       * There are 0 or more rest parameters in the array
+       * NOTE: There are 0 or more rest parameters in the array
        * string
        */
     ],
@@ -741,7 +741,7 @@ export default {
       'error',
 
       /*
-       * There are 0 or more rest parameters in the array
+       * NOTE: There are 0 or more rest parameters in the array
        * string | { name: string, message: string }
        */
 
@@ -765,7 +765,7 @@ export default {
       'error',
 
       /*
-       * There are 0 or more rest parameters in the array
+       * NOTE: There are 0 or more rest parameters in the array
        * string | { name: string, message: string }
        */
 
@@ -807,7 +807,7 @@ export default {
       'error',
 
       /*
-       * There are 0 or more rest parameters in the array
+       * NOTE: There are 0 or more rest parameters in the array
        */
       // { object?: string, property: string, message?: string }
 
@@ -841,7 +841,7 @@ export default {
       'error',
 
       /*
-       * There are 0 or more rest parameters in the array
+       * NOTE: There are 0 or more rest parameters in the array
        * string | { selector: string, message: string }
        */
     ],
