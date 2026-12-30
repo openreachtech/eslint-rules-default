@@ -495,6 +495,9 @@ export default {
     ],
     'no-extend-native': [
       'error',
+      {
+        exceptions: [],
+      },
     ],
     'no-extra-bind': [
       'error',
