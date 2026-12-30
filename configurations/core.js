@@ -278,7 +278,16 @@ export default {
     ],
     'max-nested-callbacks': [
       'error',
-      10,
+      {
+        max: 10,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 10,
+        checkConstructorCallCallbacks: false,
+      },
     ],
     'max-params': [
       'error',
