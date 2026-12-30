@@ -921,6 +921,9 @@ export default {
     ],
     'no-unmodified-loop-condition': [
       'error',
+      {
+        checkConditionalExpressions: false,
+      },
     ],
     'no-unneeded-ternary': [
       'error',
