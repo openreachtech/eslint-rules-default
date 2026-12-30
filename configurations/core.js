@@ -20,6 +20,7 @@ export default {
       {
         allowImplicit: false,
         checkForEach: false,
+        allowVoid: false,
       },
     ],
     'arrow-body-style': [
