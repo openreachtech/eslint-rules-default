@@ -1227,6 +1227,7 @@ export default {
         minKeys: 2,
         natural: false,
         allowLineSeparatedGroups: false,
+        ignoreComputedKeys: false,
       },
     ],
     'sort-vars': [
