@@ -565,6 +565,9 @@ export default {
     'no-inner-declarations': [
       'error',
       'functions',
+      {
+        blockScopedFunctions: 'allow',
+      },
     ],
     'no-invalid-regexp': [
       'error',
