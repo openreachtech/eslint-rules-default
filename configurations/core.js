@@ -404,6 +404,9 @@ export default {
     ],
     'no-constant-binary-expression': [
       'error',
+      {
+        checkRelationalComparisons: false,
+      },
     ],
     'no-constant-condition': [
       'error',
