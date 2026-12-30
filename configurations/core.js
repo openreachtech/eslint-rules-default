@@ -72,6 +72,13 @@ export default {
       {
         enforceForClassFields: true,
         exceptMethods: [],
+        ignoreOverrideMethods: false,
+
+        /*
+         * NOTE: Commented out because it has no default and applies to TypeScript only.
+         * The value is 'all' or 'public-fields'.
+         */
+        // ignoreClassesWithImplements: 'all',
       },
     ],
     complexity: [
