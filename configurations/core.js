@@ -1117,6 +1117,19 @@ export default {
       {
         array: true,
         object: true,
+
+        /*
+         * NOTE: Commented out because these set the options per node type,
+         * in place of the two above, and the schema rejects a mix of the two forms.
+         */
+        // VariableDeclarator: {
+        //   array: true,
+        //   object: true,
+        // },
+        // AssignmentExpression: {
+        //   array: true,
+        //   object: true,
+        // },
       },
       {
         enforceForRenamedProperties: false,
