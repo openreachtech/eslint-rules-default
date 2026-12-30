@@ -624,6 +624,11 @@ export default {
         ignore: [],
         ignoreArrayIndexes: false,
         ignoreDefaultValues: false,
+        ignoreClassFieldInitialValues: false,
+        ignoreEnums: false,
+        ignoreNumericLiteralTypes: false,
+        ignoreReadonlyClassProperties: false,
+        ignoreTypeIndexes: false,
       },
     ],
     'no-misleading-character-class': [
