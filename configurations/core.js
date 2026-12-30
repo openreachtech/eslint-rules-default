@@ -1193,6 +1193,13 @@ export default {
     ],
     'require-unicode-regexp': [
       'error',
+      {
+        /*
+         * NOTE: Commented out because either flag is accepted unless this is given.
+         * The value is 'u' or 'v'.
+         */
+        // requireFlag: 'u',
+      },
     ],
     'require-yield': [
       'error',
