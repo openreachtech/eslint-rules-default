@@ -167,6 +167,14 @@ export default {
       'expression',
       {
         allowArrowFunctions: false,
+        allowTypeAnnotation: false,
+        overrides: {
+          /*
+           * NOTE: Commented out because named exports follow the string above unless this is given.
+           * The value is 'declaration', 'expression' or 'ignore'.
+           */
+          // namedExports: 'expression',
+        },
       },
     ],
     'getter-return': [
