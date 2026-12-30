@@ -155,6 +155,12 @@ export default {
     'func-names': [
       'error',
       'always',
+      {
+        /*
+         * NOTE: Commented out because generators follow the string above unless this is given.
+         */
+        // generators: 'always',
+      },
     ],
     'func-style': [
       'error',
