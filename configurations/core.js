@@ -249,7 +249,15 @@ export default {
     ],
     'max-depth': [
       'error',
-      4,
+      {
+        max: 4,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 4,
+      },
     ],
     'max-lines': [
       'error',
