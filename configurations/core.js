@@ -311,7 +311,18 @@ export default {
     ],
     'max-statements': [
       'error',
-      10,
+      {
+        max: 10,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 10,
+      },
+      {
+        ignoreTopLevelFunctions: false,
+      },
     ],
     'new-cap': [
       'error',
