@@ -962,6 +962,7 @@ export default {
         allowTernary: false,
         allowTaggedTemplates: false,
         enforceForJSX: false,
+        ignoreDirectives: false,
       },
     ],
     'no-unused-labels': [
