@@ -738,6 +738,22 @@ export default {
       'error',
       // There are 0 or more rest parameters in the array
       // string | { name: string, message: string }
+
+      /*
+       * NOTE: Commented out because this object form takes the place of the rest parameters,
+       * and `globals` has no default.
+       */
+      // {
+      //   globals: [
+      //     'event',
+      //     {
+      //       name: 'fdescribe',
+      //       message: 'Use describe instead.',
+      //     },
+      //   ],
+      //   checkGlobalObject: false,
+      //   globalObjects: [],
+      // },
     ],
     'no-restricted-imports': [
       'error',
