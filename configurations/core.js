@@ -113,6 +113,13 @@ export default {
     ],
     'default-case': [
       'error',
+      {
+        /*
+         * NOTE: An empty string keeps the built-in pattern /^no default$/iu,
+         * whose case-insensitive flag a string given here cannot express.
+         */
+        commentPattern: '',
+      },
     ],
     'default-case-last': [
       'error',
