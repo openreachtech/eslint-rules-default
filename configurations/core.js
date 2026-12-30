@@ -12,6 +12,7 @@ export default {
         setWithoutGet: true,
         getWithoutSet: false,
         enforceForClassMembers: true,
+        enforceForTSTypes: false,
       },
     ],
     'array-callback-return': [
@@ -19,6 +20,7 @@ export default {
       {
         allowImplicit: false,
         checkForEach: false,
+        allowVoid: false,
       },
     ],
     'arrow-body-style': [
@@ -48,6 +50,21 @@ export default {
         ignoreInlineComments: false,
         ignoreConsecutiveComments: false,
         ignorePattern: '',
+
+        /*
+         * NOTE: Commented out because these set the options per comment type,
+         * in place of the three above, and the schema rejects a mix of the two forms.
+         */
+        // line: {
+        //   ignoreInlineComments: false,
+        //   ignoreConsecutiveComments: false,
+        //   ignorePattern: '',
+        // },
+        // block: {
+        //   ignoreInlineComments: false,
+        //   ignoreConsecutiveComments: false,
+        //   ignorePattern: '',
+        // },
       },
     ],
     'class-methods-use-this': [
@@ -55,12 +72,26 @@ export default {
       {
         enforceForClassFields: true,
         exceptMethods: [],
+        ignoreOverrideMethods: false,
+
+        /*
+         * NOTE: Commented out because it has no default and applies to TypeScript only.
+         * The value is 'all' or 'public-fields'.
+         */
+        // ignoreClassesWithImplements: 'all',
       },
     ],
     complexity: [
       'error',
       {
         max: 20,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 20,
+        variant: 'classic',
       },
     ],
     'consistent-return': [
@@ -82,6 +113,13 @@ export default {
     ],
     'default-case': [
       'error',
+      {
+        /*
+         * NOTE: An empty string keeps the built-in pattern /^no default$/iu,
+         * whose case-insensitive flag a string given here cannot express.
+         */
+        commentPattern: '',
+      },
     ],
     'default-case-last': [
       'error',
@@ -99,6 +137,9 @@ export default {
     eqeqeq: [
       'error',
       'always',
+      {
+        null: 'always',
+      },
     ],
     'for-direction': [
       'error',
@@ -106,16 +147,34 @@ export default {
     'func-name-matching': [
       'error',
       'always',
+      {
+        considerPropertyDescriptor: false,
+        includeCommonJSModuleExports: false,
+      },
     ],
     'func-names': [
       'error',
       'always',
+      {
+        /*
+         * NOTE: Commented out because generators follow the string above unless this is given.
+         */
+        // generators: 'always',
+      },
     ],
     'func-style': [
       'error',
       'expression',
       {
         allowArrowFunctions: false,
+        allowTypeAnnotation: false,
+        overrides: {
+          /*
+           * NOTE: Commented out because named exports follow the string above unless this is given.
+           * The value is 'declaration', 'expression' or 'ignore'.
+           */
+          // namedExports: 'expression',
+        },
       },
     ],
     'getter-return': [
@@ -127,6 +186,9 @@ export default {
     'grouped-accessor-pairs': [
       'error',
       'anyOrder',
+      {
+        enforceForTSTypes: false,
+      },
     ],
     'guard-for-in': [
       'error',
@@ -159,6 +221,13 @@ export default {
     'init-declarations': [
       'error',
       'always',
+
+      /*
+       * NOTE: Commented out because the schema accepts this object only after 'never'.
+       */
+      // {
+      //   ignoreForLoopInit: false,
+      // },
     ],
     'jsx-quotes': [
       'error',
@@ -180,7 +249,15 @@ export default {
     ],
     'max-depth': [
       'error',
-      4,
+      {
+        max: 4,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 4,
+      },
     ],
     'max-lines': [
       'error',
@@ -201,15 +278,51 @@ export default {
     ],
     'max-nested-callbacks': [
       'error',
-      10,
+      {
+        max: 10,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 10,
+        checkConstructorCallCallbacks: false,
+      },
     ],
     'max-params': [
       'error',
-      3,
+      {
+        max: 3,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 3,
+        countThis: 'except-void',
+
+        /*
+         * NOTE: Commented out because it is the legacy form of `countThis`,
+         * and the schema rejects the two together.
+         * `false` means 'except-void', and `true` means 'always'.
+         */
+        // countVoidThis: false,
+      },
     ],
     'max-statements': [
       'error',
-      10,
+      {
+        max: 10,
+
+        /*
+         * NOTE: Commented out because `maximum` is a legacy alias of `max`,
+         * and it takes precedence over `max` where both are given.
+         */
+        // maximum: 10,
+      },
+      {
+        ignoreTopLevelFunctions: false,
+      },
     ],
     'new-cap': [
       'error',
@@ -217,7 +330,9 @@ export default {
         newIsCap: true,
         capIsNew: true,
         newIsCapExceptions: [],
+        newIsCapExceptionPattern: '',
         capIsNewExceptions: [],
+        capIsNewExceptionPattern: '',
         properties: true,
       },
     ],
@@ -289,6 +404,9 @@ export default {
     ],
     'no-constant-binary-expression': [
       'error',
+      {
+        checkRelationalComparisons: false,
+      },
     ],
     'no-constant-condition': [
       'error',
@@ -333,6 +451,7 @@ export default {
       'error',
       {
         includeExports: false,
+        allowSeparateTypeImports: false,
       },
     ],
     'no-else-return': [
@@ -358,18 +477,27 @@ export default {
     ],
     'no-empty-pattern': [
       'error',
+      {
+        allowObjectPatternsAsParameters: false,
+      },
     ],
     'no-eq-null': [
       'error',
     ],
     'no-eval': [
       'error',
+      {
+        allowIndirect: false,
+      },
     ],
     'no-ex-assign': [
       'error',
     ],
     'no-extend-native': [
       'error',
+      {
+        exceptions: [],
+      },
     ],
     'no-extra-bind': [
       'error',
@@ -378,6 +506,12 @@ export default {
       'error',
       {
         enforceForLogicalOperands: false,
+
+        /*
+         * NOTE: Commented out because it replaces the deprecated option above,
+         * and the schema rejects the two together.
+         */
+        // enforceForInnerExpressions: false,
       },
     ],
     'no-extra-label': [
@@ -388,6 +522,7 @@ export default {
       {
         allowEmptyCase: true,
         commentPattern: '',
+        reportUnusedFallthroughComment: false,
       },
     ],
     'no-func-assign': [
@@ -430,6 +565,9 @@ export default {
     'no-inner-declarations': [
       'error',
       'functions',
+      {
+        blockScopedFunctions: 'allow',
+      },
     ],
     'no-invalid-regexp': [
       'error',
@@ -486,10 +624,18 @@ export default {
         ignore: [],
         ignoreArrayIndexes: false,
         ignoreDefaultValues: false,
+        ignoreClassFieldInitialValues: false,
+        ignoreEnums: false,
+        ignoreNumericLiteralTypes: false,
+        ignoreReadonlyClassProperties: false,
+        ignoreTypeIndexes: false,
       },
     ],
     'no-misleading-character-class': [
       'error',
+      {
+        allowEscape: false,
+      },
     ],
     'no-multi-assign': [
       'error',
@@ -555,6 +701,9 @@ export default {
     ],
     'no-promise-executor-return': [
       'error',
+      {
+        allowVoid: false,
+      },
     ],
     'no-proto': [
       'error',
@@ -589,16 +738,92 @@ export default {
       'error',
       // There are 0 or more rest parameters in the array
       // string | { name: string, message: string }
+
+      /*
+       * NOTE: Commented out because this object form takes the place of the rest parameters,
+       * and `globals` has no default.
+       */
+      // {
+      //   globals: [
+      //     'event',
+      //     {
+      //       name: 'fdescribe',
+      //       message: 'Use describe instead.',
+      //     },
+      //   ],
+      //   checkGlobalObject: false,
+      //   globalObjects: [],
+      // },
     ],
     'no-restricted-imports': [
       'error',
       // There are 0 or more rest parameters in the array
       // string | { name: string, message: string }
+
+      /*
+       * NOTE: Commented out because there is nothing to restrict by default.
+       * An object in the rest parameters takes the keys of an element of `paths` below.
+       * The object form takes the place of the rest parameters.
+       * In an element of `paths`, give either `importNames` or `allowImportNames`, never both.
+       * An element of `patterns` can also be a string, where every element is one.
+       * In an element of `patterns`, give either `group` or `regex`, never both.
+       * Of the import name keys there, only `importNames` and `importNamePattern` can be given together.
+       */
+      // {
+      //   paths: [
+      //     {
+      //       name: 'module-name',
+      //       message: 'Use another module.',
+      //       importNames: ['alpha'],
+      //       allowImportNames: ['beta'],
+      //       allowTypeImports: false,
+      //     },
+      //   ],
+      //   patterns: [
+      //     {
+      //       group: ['module-name/*'],
+      //       regex: '^module-name/',
+      //       importNames: ['alpha'],
+      //       importNamePattern: '^alpha',
+      //       allowImportNames: ['beta'],
+      //       allowImportNamePattern: '^beta',
+      //       message: 'Use another module.',
+      //       caseSensitive: false,
+      //       allowTypeImports: false,
+      //     },
+      //   ],
+      // },
     ],
     'no-restricted-properties': [
       'error',
       // There are 0 or more rest parameters in the array
       // { object?: string, property: string, message?: string }
+
+      /*
+       * NOTE: Commented out because there is nothing to restrict by default.
+       * Each element needs `object` or `property`.
+       */
+      // {
+      //   object: 'alpha',
+      //   property: 'beta',
+      //   message: 'Use gamma instead.',
+      // },
+
+      /*
+       * NOTE: `allowObjects` goes with `property` alone.
+       */
+      // {
+      //   property: 'beta',
+      //   allowObjects: ['alpha'],
+      // },
+
+      /*
+       * NOTE: `allowProperties` goes with `object` alone.
+       */
+      // {
+      //   object: 'alpha',
+      //   allowProperties: ['beta'],
+      // },
     ],
     'no-restricted-syntax': [
       'error',
@@ -640,10 +865,15 @@ export default {
         hoist: 'functions',
         ignoreOnInitialization: false,
         allow: [],
+        ignoreTypeValueShadow: true,
+        ignoreFunctionTypeParameterNameValueShadow: true,
       },
     ],
     'no-shadow-restricted-names': [
       'error',
+      {
+        reportGlobalThis: true,
+      },
     ],
     'no-sparse-arrays': [
       'error',
@@ -691,6 +921,9 @@ export default {
     ],
     'no-unmodified-loop-condition': [
       'error',
+      {
+        checkConditionalExpressions: false,
+      },
     ],
     'no-unneeded-ternary': [
       'error',
@@ -703,6 +936,9 @@ export default {
     ],
     'no-unreachable-loop': [
       'error',
+      {
+        ignore: [],
+      },
     ],
     'no-unsafe-finally': [
       'error',
@@ -726,6 +962,7 @@ export default {
         allowTernary: false,
         allowTaggedTemplates: false,
         enforceForJSX: false,
+        ignoreDirectives: false,
       },
     ],
     'no-unused-labels': [
@@ -745,6 +982,9 @@ export default {
         caughtErrorsIgnorePattern: '',
         ignoreRestSiblings: false,
         destructuredArrayIgnorePattern: '',
+        ignoreClassWithStaticInitBlock: false,
+        ignoreUsingDeclarations: false,
+        reportUsedIgnorePattern: false,
       },
     ],
     'no-use-before-define': [
@@ -754,6 +994,9 @@ export default {
         classes: true,
         variables: true,
         allowNamedExports: false,
+        enums: true,
+        typedefs: true,
+        ignoreTypeReferences: true,
       },
     ],
     'no-useless-assignment': [
@@ -782,6 +1025,9 @@ export default {
     ],
     'no-useless-escape': [
       'error',
+      {
+        allowRegexCharacters: [],
+      },
     ],
     'no-useless-rename': [
       'error',
@@ -806,6 +1052,22 @@ export default {
     'one-var': [
       'error',
       'always',
+
+      /*
+       * NOTE: Commented out because either object form below takes the place of the string above.
+       */
+      // {
+      //   separateRequires: false,
+      //   var: 'always',
+      //   let: 'always',
+      //   const: 'always',
+      //   using: 'always',
+      //   awaitUsing: 'always',
+      // },
+      // {
+      //   initialized: 'always',
+      //   uninitialized: 'always',
+      // },
     ],
     'no-warning-comments': [
       'error',
@@ -855,6 +1117,19 @@ export default {
       {
         array: true,
         object: true,
+
+        /*
+         * NOTE: Commented out because these set the options per node type,
+         * in place of the two above, and the schema rejects a mix of the two forms.
+         */
+        // VariableDeclarator: {
+        //   array: true,
+        //   object: true,
+        // },
+        // AssignmentExpression: {
+        //   array: true,
+        //   object: true,
+        // },
       },
       {
         enforceForRenamedProperties: false,
@@ -918,6 +1193,13 @@ export default {
     ],
     'require-unicode-regexp': [
       'error',
+      {
+        /*
+         * NOTE: Commented out because either flag is accepted unless this is given.
+         * The value is 'u' or 'v'.
+         */
+        // requireFlag: 'u',
+      },
     ],
     'require-yield': [
       'error',
@@ -945,6 +1227,7 @@ export default {
         minKeys: 2,
         natural: false,
         allowLineSeparatedGroups: false,
+        ignoreComputedKeys: false,
       },
     ],
     'sort-vars': [
@@ -983,6 +1266,10 @@ export default {
     yoda: [
       'error',
       'never',
+      {
+        exceptRange: false,
+        onlyEquality: false,
+      },
     ],
   },
 }
