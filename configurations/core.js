@@ -506,6 +506,12 @@ export default {
       'error',
       {
         enforceForLogicalOperands: false,
+
+        /*
+         * NOTE: Commented out because it replaces the deprecated option above,
+         * and the schema rejects the two together.
+         */
+        // enforceForInnerExpressions: false,
       },
     ],
     'no-extra-label': [
