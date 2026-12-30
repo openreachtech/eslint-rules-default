@@ -477,6 +477,9 @@ export default {
     ],
     'no-empty-pattern': [
       'error',
+      {
+        allowObjectPatternsAsParameters: false,
+      },
     ],
     'no-eq-null': [
       'error',
