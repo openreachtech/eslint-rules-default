@@ -871,6 +871,9 @@ export default {
     ],
     'no-shadow-restricted-names': [
       'error',
+      {
+        reportGlobalThis: true,
+      },
     ],
     'no-sparse-arrays': [
       'error',
