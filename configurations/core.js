@@ -147,6 +147,10 @@ export default {
     'func-name-matching': [
       'error',
       'always',
+      {
+        considerPropertyDescriptor: false,
+        includeCommonJSModuleExports: false,
+      },
     ],
     'func-names': [
       'error',
