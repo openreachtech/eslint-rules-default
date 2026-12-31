@@ -45,9 +45,6 @@ export default [
       'no-undefined': [
         'off', // 'error'
       ],
-      'no-warning-comments': [
-        'off', // 'error'
-      ],
       'one-var': [
         'off', // 'error'
       ],
