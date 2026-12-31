@@ -39,15 +39,12 @@ In your `eslint.config.js` file, import `@openreachtech/eslint-rules-default` an
 
 ```js
 // eslint.config.js
-import stylistic from '@stylistic/eslint-plugin'
-
 import configurationHash from '@openreachtech/eslint-rules-default'
 
 export default [
   {
     rules: {
       ...configurationHash.core.rules,
-      ...stylistic.configs['disable-legacy'].rules, // TODO: Not required after v10.
 
       'array-callback-return': [
         'error',
@@ -71,77 +68,18 @@ export default [
 ]
 ```
 
-#### Advanced Configuration
-
-This package also contains stylistic plugin ruleset.
-
-* [@stylistic/eslint-plugin](https://www.npmjs.com/package/@stylistic/eslint-plugin)
-
-#### Frequently-Disabled Rules
-
-Core rules of ESLint v9 includes stylistic-related rules.
-
-When using `@stylistic/eslint-plugin` with ESLint v9, please disable stylistic-related rules in the core ruleset as follows:
-
-
-```js
-// eslint.config.js
-import stylistic from '@stylistic/eslint-plugin'
-
-import configurationHash from '@openreachtech/eslint-rules-default'
-
-export default [
-  // core rules
-  {
-    rules: {
-      ...configurationHash.core.rules,
-      ...stylistic.configs['disable-legacy'].rules, // <--- ✅
-
-      'array-callback-return': [
-        'error',
-        {
-          allowImplicit: false,
-          checkForEach: true, // false
-        },
-      ],
-
-      ...
-    },
-  },
-
-  // @stylistic rules
-  {
-    ...configurationHash.stylistic,
-
-    rules: [
-      ...configurationHash.stylistic.rules,
-
-      '@stylistic/indent-binary-ops': [
-        'error',
-        4, // 2
-      ],
-
-      ...
-    ],
-  },
-]
-```
-
 ## Track of Changes with Line Comments
 
 When overwriting default values ​​in each ESLint Config package, we recommend leaving the default values ​​as line comments.
 
 ```js
 // eslint.config.js
-import stylistic from '@stylistic/eslint-plugin'
-
 import configurationHash from '@openreachtech/eslint-rules-default'
 
 export default [
   {
     rules: {
       ...configurationHash.core.rules,
-      ...stylistic.configs['disable-legacy'].rules,
 
       'array-callback-return': [
         'error',
