@@ -45,9 +45,6 @@ export default [
       'no-undefined': [
         'off', // 'error'
       ],
-      'one-var': [
-        'off', // 'error'
-      ],
       'sort-imports': [
         'off', // 'error'
       ],
