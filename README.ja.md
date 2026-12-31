@@ -38,15 +38,12 @@ npm install --save-dev \
 
 ```js
 // eslint.config.js
-import stylistic from '@stylistic/eslint-plugin'
-
 import configurationHash from '@openreachtech/eslint-rules-default'
 
 export default [
   {
     rules: {
       ...configurationHash.core.rules,
-      ...stylistic.configs['disable-legacy'].rules, // TODO: Not required after v10.
 
       'array-callback-return': [
         'error',
@@ -70,76 +67,18 @@ export default [
 ]
 ```
 
-#### Advanced Configuration
-
-此のパッケージには、stylistic plugin のルールセットも含まれています。
-
-* [@stylistic/eslint-plugin](https://www.npmjs.com/package/@stylistic/eslint-plugin)
-
-#### Frequently-Disabled Rules
-
-ESLint v9 のコア・ルールセットには、stylistic 関連のルールが含まれています。
-
-ESLint v9 で `@stylistic/eslint-plugin` を使う場合は、以下の様にしてコア・ルールセット内の stylistic 関連のルールを無効化します。
-
-```js
-// eslint.config.js
-import stylistic from '@stylistic/eslint-plugin'
-
-import configurationHash from '@openreachtech/eslint-rules-default'
-
-export default [
-  // core rules
-  {
-    rules: {
-      ...configurationHash.core.rules,
-      ...stylistic.configs['disable-legacy'].rules, // <--- ✅
-
-      'array-callback-return': [
-        'error',
-        {
-          allowImplicit: false,
-          checkForEach: true, // false
-        },
-      ],
-
-      ...
-    },
-  },
-
-  // @stylistic rules
-  {
-    ...configurationHash.stylistic,
-
-    rules: [
-      ...configurationHash.stylistic.rules,
-
-      '@stylistic/indent-binary-ops': [
-        'error',
-        4, // 2
-      ],
-
-      ...
-    ],
-  },
-]
-```
-
 ## Track of Changes with Line Comments
 
 各 ESLint Config パッケージでディフォルトの値を上書きする時は、ディフォルトの値をラインコメントで残しておく方法がお薦めです。
 
 ```js
 // eslint.config.js
-import stylistic from '@stylistic/eslint-plugin'
-
 import configurationHash from '@openreachtech/eslint-rules-default'
 
 export default [
   {
     rules: {
       ...configurationHash.core.rules,
-      ...stylistic.configs['disable-legacy'].rules,
 
       'array-callback-return': [
         'error',
