@@ -533,12 +533,18 @@ export default {
     'no-octal-escape': [
       'error',
     ],
+
+    /*
+     * NOTE: ignorePropertyModificationsFor and ignorePropertyModificationsForRegex are commented out,
+     * because ESLint rejects them where props is false and stops with an error.
+     * Give them only together with props: true.
+     */
     'no-param-reassign': [
       'error',
       {
         props: false,
-        ignorePropertyModificationsFor: [],
-        ignorePropertyModificationsForRegex: [],
+        // ignorePropertyModificationsFor: [],
+        // ignorePropertyModificationsForRegex: [],
       },
     ],
     'no-plusplus': [
