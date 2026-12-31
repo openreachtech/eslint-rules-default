@@ -896,6 +896,13 @@ export default {
     'prefer-template': [
       'error',
     ],
+    'preserve-caught-error': [
+      'error',
+      {
+        requireCatchParameter: false,
+        errorClassNames: [],
+      },
+    ],
     radix: [
       'error',
       'always',
