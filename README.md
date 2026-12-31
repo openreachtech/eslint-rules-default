@@ -25,7 +25,7 @@ Please add the following line to your `.npmrc` file.
 @openreachtech:registry=https://npm.pkg.github.com
 ```
 
-Install this package alongside ESLint v9 or greater:
+Install this package alongside ESLint v10 or greater:
 
 ```sh
 npm install --save-dev \
