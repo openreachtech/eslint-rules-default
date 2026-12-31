@@ -45,9 +45,6 @@ export default [
       'no-undefined': [
         'off', // 'error'
       ],
-      'sort-imports': [
-        'off', // 'error'
-      ],
       'sort-keys': [
         'off', // 'error'
       ],
