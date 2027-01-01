@@ -657,6 +657,9 @@ export default {
     'no-new-func': [
       'error',
     ],
+    'no-new-native-nonconstructor': [
+      'error',
+    ],
     'no-new-wrappers': [
       'error',
     ],
