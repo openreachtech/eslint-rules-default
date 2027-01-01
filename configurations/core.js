@@ -993,7 +993,7 @@ export default {
         varsIgnorePattern: '',
         args: 'after-used',
         argsIgnorePattern: '',
-        caughtErrors: 'none',
+        caughtErrors: 'all',
         caughtErrorsIgnorePattern: '',
         ignoreRestSiblings: false,
         destructuredArrayIgnorePattern: '',
