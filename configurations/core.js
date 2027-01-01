@@ -839,9 +839,6 @@ export default {
       'error',
       'except-parens',
     ],
-    'no-return-await': [
-      'error',
-    ],
     'no-script-url': [
       'error',
     ],
