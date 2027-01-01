@@ -1029,7 +1029,7 @@ export default {
     'no-useless-computed-key': [
       'error',
       {
-        enforceForClassMembers: false,
+        enforceForClassMembers: true,
       },
     ],
     'no-useless-concat': [
