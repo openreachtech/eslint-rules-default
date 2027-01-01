@@ -414,7 +414,7 @@ export default {
     'no-constant-condition': [
       'error',
       {
-        checkLoops: true,
+        checkLoops: 'allExceptWhileTrue',
       },
     ],
     'no-constructor-return': [
@@ -523,7 +523,7 @@ export default {
     'no-fallthrough': [
       'error',
       {
-        allowEmptyCase: true,
+        allowEmptyCase: false,
         commentPattern: '',
         reportUnusedFallthroughComment: false,
       },
@@ -993,7 +993,7 @@ export default {
         varsIgnorePattern: '',
         args: 'after-used',
         argsIgnorePattern: '',
-        caughtErrors: 'none',
+        caughtErrors: 'all',
         caughtErrorsIgnorePattern: '',
         ignoreRestSiblings: false,
         destructuredArrayIgnorePattern: '',
@@ -1029,7 +1029,7 @@ export default {
     'no-useless-computed-key': [
       'error',
       {
-        enforceForClassMembers: false,
+        enforceForClassMembers: true,
       },
     ],
     'no-useless-concat': [
