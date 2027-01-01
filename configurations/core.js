@@ -523,7 +523,7 @@ export default {
     'no-fallthrough': [
       'error',
       {
-        allowEmptyCase: true,
+        allowEmptyCase: false,
         commentPattern: '',
         reportUnusedFallthroughComment: false,
       },
