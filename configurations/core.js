@@ -657,9 +657,6 @@ export default {
     'no-new-func': [
       'error',
     ],
-    'no-new-object': [
-      'error',
-    ],
     'no-new-symbol': [
       'error',
     ],
