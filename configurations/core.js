@@ -669,6 +669,9 @@ export default {
     'no-obj-calls': [
       'error',
     ],
+    'no-object-constructor': [
+      'error',
+    ],
     'no-octal': [
       'error',
     ],
