@@ -11,6 +11,8 @@
 
 他の ESLint 構成リポジトリの基本ルールセットとして使用すると、すべてのルールが機能します。無効にしたいルールは、各ルールを明示的にオフにする必要があります。
 
+ESLint で deprecated になったルールは `core` に含まれません。 named export の `deprecated` が deprecated なルールを `'off'` で定義します。対象は `configurations/deprecated.js` にあります。
+
 此のパッケージは、Flat Config 専用です。
 
 ## Usage

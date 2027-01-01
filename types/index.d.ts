@@ -4,8 +4,15 @@ import {
 
 declare module '@openreachtech/eslint-rules-default' {
   const core: ESLint.ConfigData
+  const deprecated: ESLint.ConfigData
 
-  export = {
-    core,
+  const configurationHash: {
+    core: ESLint.ConfigData
+  }
+
+  export default configurationHash
+
+  export {
+    deprecated,
   }
 }

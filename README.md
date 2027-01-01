@@ -12,6 +12,9 @@ This package provides ESLint rules with default options.
 If this package is used as a base ruleset in another ESLint config repository, all rules
 are enabled by default. You must explicitly turn off each rule that you want to disable.
 
+Rules that ESLint has deprecated are not included in `core`. The named export `deprecated`
+declares deprecated rules as `'off'`, as listed in `configurations/deprecated.js`.
+
 This package is only for Flat Config.
 
 ## Usage

@@ -232,10 +232,6 @@ export default {
       //   ignoreForLoopInit: false,
       // },
     ],
-    'jsx-quotes': [
-      'error',
-      'prefer-double',
-    ],
     'logical-assignment-operators': [
       'error',
       'always',
@@ -661,10 +657,7 @@ export default {
     'no-new-func': [
       'error',
     ],
-    'no-new-object': [
-      'error',
-    ],
-    'no-new-symbol': [
+    'no-new-native-nonconstructor': [
       'error',
     ],
     'no-new-wrappers': [
@@ -674,6 +667,9 @@ export default {
       'error',
     ],
     'no-obj-calls': [
+      'error',
+    ],
+    'no-object-constructor': [
       'error',
     ],
     'no-octal': [
@@ -848,9 +844,6 @@ export default {
     'no-return-assign': [
       'error',
       'except-parens',
-    ],
-    'no-return-await': [
-      'error',
     ],
     'no-script-url': [
       'error',
