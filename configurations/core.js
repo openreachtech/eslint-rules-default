@@ -232,10 +232,6 @@ export default {
       //   ignoreForLoopInit: false,
       // },
     ],
-    'jsx-quotes': [
-      'error',
-      'prefer-double',
-    ],
     'logical-assignment-operators': [
       'error',
       'always',
