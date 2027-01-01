@@ -414,7 +414,7 @@ export default {
     'no-constant-condition': [
       'error',
       {
-        checkLoops: true,
+        checkLoops: 'allExceptWhileTrue',
       },
     ],
     'no-constructor-return': [
